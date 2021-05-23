@@ -12,6 +12,7 @@ Class for handling the manipulation of image data in the PNG format, Data in the
 
 
 # PNGFileFactory
+Singleton Class for creating PNGFiles
 
 * Save ( )
 > Take an incoming PNGFile and write it to an outgoing stream in a PNG Format
